@@ -1,0 +1,44 @@
+{
+  "links": {
+    "大霸尖山": "records/2026-dabajianshan.md",
+    "台北大縱走（8段）": "records/2026-taipei-grand-trail.md",
+    "岡仁波齊": "records/2026-kailash-kora.md",
+    "桃源谷": "records/2026-12-05-taoyuangu.md",
+    "合歡群峰": "plans/2027-hehuan.md",
+    "唐麻丹山（谷關七雄）": "plans/guguan-training.md",
+    "東卯山（谷關七雄）": "plans/guguan-training.md",
+    "桃山": "records/2019-taoshan.md",
+    "雪山": "records/2020-xueshan.md",
+    "雪山東峰": "records/2020-xueshan.md",
+    "小霸尖山": "records/2026-dabajianshan.md",
+    "伊澤山": "records/2026-dabajianshan.md",
+    "加利山": "records/2026-dabajianshan.md",
+    "奇萊南峰": "records/2023-qilai-nanhua.md",
+    "南華山": "records/2023-qilai-nanhua.md",
+    "白石山（大溪）": "plans/baishishan.md",
+    "白毛山（谷關七雄）": "plans/guguan-training.md",
+    "石門山": "plans/2027-hehuan.md",
+    "合歡主峰": "plans/2027-hehuan.md",
+    "合歡東峰": "plans/2027-hehuan.md",
+    "合歡北峰": "plans/2027-hehuan.md"
+  },
+  "plans": [
+    "plans/2027-hehuan.md",
+    "plans/hehuan-details.md",
+    "plans/guguan-training.md",
+    "plans/hehuan-gear.md",
+    "plans/baishishan.md"
+  ],
+  "routes": [
+    "routes/hehuan-qunfeng.md"
+  ],
+  "records": [
+    "records/2026-12-05-taoyuangu.md",
+    "records/2026-dabajianshan.md",
+    "records/2026-taipei-grand-trail.md",
+    "records/2026-kailash-kora.md",
+    "records/2019-taoshan.md",
+    "records/2020-xueshan.md",
+    "records/2023-qilai-nanhua.md"
+  ]
+}

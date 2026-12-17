@@ -1,0 +1,12 @@
+.DS_Store
+.env
+node_modules/
+dist/
+.astro/
+CLAUDE.md
+# 未檢查的原始軌跡
+gpx/raw/
+# 第三方參考資料，不公開
+百岳資料.pdf
+plans/private/
+assets/LINE_*
