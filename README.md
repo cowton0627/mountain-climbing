@@ -19,7 +19,10 @@
 - `data/pages.json`：哪些行程連到哪份 Markdown，以及計畫、路線、紀錄清單。**新增一份 Markdown 後要在這裡登記**。
 - `data/hikes.csv` 欄位內不要放半形逗號與引號。
 
-## 發布到 GitHub Pages
+## 已發布
+網站：<https://cowton0627.github.io/mountain-climbing/>。更新流程：改檔 → 本機預覽確認 → commit → `git push`，約 1–2 分鐘生效。push 前先做下面第 3 點的隱私檢查。
+
+## 發布到 GitHub Pages（首次設定）
 1. 推到 GitHub（Pages 需公開 repo，私人 repo 需付費方案）。
 2. Settings → Pages → Source 選 `main` 分支、`/ (root)`。
 3. **發布前檢查**：`git grep` 搜尋電話、姓名、真實住址；確認 `plans/private/` 與 `百岳資料.pdf` 沒被追蹤；確認照片與 GPX 已取得同行者同意、已裁掉住家附近的起訖點。
